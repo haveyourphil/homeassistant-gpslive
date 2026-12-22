@@ -51,7 +51,7 @@ To remove GPSLive completely, delete its entry under Devices & services, then re
 
 ## Development and releases
 
-Use Python 3.14.2 or later for the current test environment:
+Use a fresh Python 3.14.2+ environment for the official `pytest-homeassistant` plugin. CI also tests Home Assistant 2025.5.0 separately on Python 3.13 with `requirements-test-min.txt`. The two pytest plugins cannot share an environment.
 
 ```sh
 python3 -m venv .venv
