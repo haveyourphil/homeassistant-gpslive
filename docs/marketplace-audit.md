@@ -1,5 +1,7 @@
 # Marketplace and Home Assistant audit
 
+**Historical audit.** GPSLive now requires Home Assistant 2026.10.0 and uses the official test plugin on Python 3.14. The results below describe the original release audit.
+
 Reviewed on 27 October 2026 against the official documentation linked below. The built-in Marketplace arrives in Home Assistant 2026.11 and uses the HACS catalog, `hacs.json` and validation action.
 
 ## Changes and compatibility

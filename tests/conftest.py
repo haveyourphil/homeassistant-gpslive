@@ -1,17 +1,11 @@
 """Small, synthetic fixtures; never use real keys or tracker data here."""
 
 from copy import deepcopy
-import sys
 
 import pytest
+from pytest_homeassistant.common import MockConfigEntry
 
 from custom_components.gpslive.const import CONF_API_KEY, DOMAIN
-
-# The minimum HA 2025.5 test environment predates the official plugin.
-if sys.version_info >= (3, 14):
-    from pytest_homeassistant.common import MockConfigEntry
-else:
-    from pytest_homeassistant_custom_component.common import MockConfigEntry
 
 IMEI = "000000000000001"
 API_KEY = "test-api-key"

@@ -16,7 +16,7 @@ Releases use the repository archive; no ZIP asset or build step is needed. A cus
 
 Update `manifest.json` and the README together, test, and publish a new matching tag and GitHub Release when using release-based updates, for example manifest `1.0.1` and tag `1.0.1`. Never replace an already published tag with different code. Write user-facing release notes, especially when a restart or newer Home Assistant is required. Use GitHub's pre-release flag for opt-in testing.
 
-`hacs.json` declares Home Assistant **2025.5.0** as the minimum supported version. Increase this only when the code requires it, and test the new minimum. Marketplace itself starts with Home Assistant 2026.11; HACS supports installations on older Home Assistant versions. Brand images require 2026.3 and do not affect runtime functionality on older versions.
+`hacs.json` declares Home Assistant **2026.10.0** as the minimum supported version. CI tests the version pinned in `requirements-dev.txt`. Check the minimum separately before release. Marketplace itself starts with Home Assistant 2026.11; HACS supports installations on older Home Assistant versions. Brand images require 2026.3 and do not affect runtime functionality on older versions.
 
 See the official [releases and updates guide](https://contributors.home-assistant.io/marketplace/guides/releases/).
 
