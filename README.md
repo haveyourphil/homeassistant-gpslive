@@ -2,7 +2,7 @@
 
 GPSLive Tracker polls the GPSLive cloud API once per minute and adds a GPS device tracker and six sensors for each tracker: odometer, speed, tracker battery, car battery voltage, status and ignition.
 
-**Version: 1.0.0** · **Home Assistant: 2025.5.0 or later** · **Cloud polling**
+**Version: 1.0.0** · **Home Assistant: 2026.10.0 or later** · **Cloud polling**
 
 The built-in [Marketplace](https://contributors.home-assistant.io/marketplace/) is available from Home Assistant 2026.11. On earlier versions, use HACS. Local brand images are displayed from Home Assistant 2026.3.
 
@@ -51,7 +51,7 @@ To remove GPSLive completely, delete its entry under Devices & services, then re
 
 ## Development and releases
 
-Use a fresh Python 3.14.2+ environment for the official `pytest-homeassistant` plugin. CI also tests Home Assistant 2025.5.0 separately on Python 3.13 with `requirements-test-min.txt`. The two pytest plugins cannot share an environment.
+Use a fresh Python 3.14.2+ environment for the official `pytest-homeassistant` plugin. CI uses the same dependencies on Python 3.14.
 
 ```sh
 python3 -m venv .venv
